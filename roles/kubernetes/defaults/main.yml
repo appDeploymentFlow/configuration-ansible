@@ -1,0 +1,4 @@
+k8s_hostname: "master-node"
+
+# Set to true if running on AWS/Azure/GCP to prevent cloud-init resets
+is_cloud_instance: false

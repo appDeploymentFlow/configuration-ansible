@@ -1,0 +1,2 @@
+# ansible-pull -U https://${1}:${2}@github.com/appDeploymentFlow/DemoMainAppFlowFirs.git -d /tmp/ansible_pull_cache -i localhost, -e "COMPONENT=${3}" app/ansible_code/playbook.yml
+ansible-playbook -i localhost, -e  "COMPONENT=docker" playbook.yml
